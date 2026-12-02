@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+~$*.docx
+robot3d/matlab/cube3d_*/
+
+# MATLAB/Simulink generated files
+*.asv
+*.slx.autosave
+*.slx.original
+*.slxc
+slprj/
+robot3d/matlab/cube3d_tracking_*/
+/baseline_results_N2001/
+robot2d/matlab/baseline_results_N2001/
+robot2d/matlab/rectangle_baseline_results/
+robot2d/matlab/step7_results_*/
+robot2d/matlab/step8_tracking_*/
